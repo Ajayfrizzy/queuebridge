@@ -6,11 +6,11 @@ QueueBridge helps service desks keep track of who is next, even when connectivit
 
 ## Live application and demo video
 
-**[Launch the live QueueBridge application](https://queuebridge.rumptycloud.app)** · **[Watch QueueBridge — Continuity in Action on YouTube (2:55)](https://youtu.be/pXa5h-StyYM)**
+**[Launch the live QueueBridge application](https://queuebridge.rumptycloud.app)** · **[Watch QueueBridge — Continuity in Action on YouTube (2:57)](https://youtu.be/rmzRcF0Rd2s)**
 
-[![QueueBridge — Continuity in Action (video thumbnail)](https://img.youtube.com/vi/pXa5h-StyYM/maxresdefault.jpg)](https://youtu.be/pXa5h-StyYM)
+[![QueueBridge — Continuity in Action (video thumbnail)](https://img.youtube.com/vi/rmzRcF0Rd2s/maxresdefault.jpg)](https://youtu.be/rmzRcF0Rd2s)
 
-Recorded in the deployed application with fictional demonstration records, this technical demonstration shows a staff workstation losing connectivity, three provisional walk-in registrations saved locally, actual reconnection and reconciliation, confirmed tickets I013–I015, mobile visitor recovery, service completion and audit integrity verification. Offline queue advancement requires a designated coordinator; this recording demonstrates offline registration and subsequent online service. The earlier audit snapshot verifies 54 events, two signed checkpoints and 12 routing decisions, with 19 recent events awaiting checkpoint coverage. [Video evidence and chapters](docs/judging/demo-video.md#technical-demonstration)
+Recorded in the deployed application with fictional demonstration records, this technical demonstration shows a staff workstation losing connectivity, three provisional walk-in registrations saved locally, actual reconnection and reconciliation, confirmed tickets I013–I015, mobile visitor recovery, service completion and audit integrity verification. Offline queue advancement requires a designated coordinator; this recording demonstrates offline registration and subsequent online service. The earlier audit snapshot verifies 54 events, two signed checkpoints and 12 routing decisions, with 19 recent events awaiting checkpoint coverage. The final video also shows how Kiro CLI and IDE, specifications and persistent steering contributed to implementation, using authentic repository excerpts and documented owner attribution. [Video evidence and chapters](docs/judging/demo-video.md#technical-demonstration)
 
 QueueBridge is a **mobile-first web application** for visitors and a desktop-friendly workspace for reception, counters, supervisors and auditors.
 
@@ -153,7 +153,7 @@ Kiro's contribution extends beyond scaffolding:
 
 The [documented handover](docs/archive/handover/QUEUEBRIDGE-CODEX-HANDOVER.md) establishes that M0–M6, Ask Que, M7.1 and M7.2 were implemented and merged before the transition at M7.3. The owner switched to Codex for final hardening, verification, refinements and release preparation because the remaining Kiro credits were insufficient to finish that phase. Codex also provided earlier code reviews. The Kiro-built functional product, specifications and engineering constraints remained the foundation for the final release.
 
-One example is the outage workflow: requirements identify the risk of competing disconnected workstations; the design assigns offline advancement authority to one coordinator; and the tasks specify replay, fencing and conflict-review checks. The [technical demonstration](https://youtu.be/pXa5h-StyYM) shows actual offline registration and reconciliation in the deployed application.
+One example is the outage workflow: requirements identify the risk of competing disconnected workstations; the design assigns offline advancement authority to one coordinator; and the tasks specify replay, fencing and conflict-review checks. The [technical demonstration](https://youtu.be/rmzRcF0Rd2s) shows actual offline registration and reconciliation in the deployed application.
 
 **[Read the complete Kiro contribution guide](docs/judging/kiro.md)** for the CLI-to-IDE workflow, milestone evidence, architecture traceability and tool attribution.
 
