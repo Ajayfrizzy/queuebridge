@@ -21,7 +21,7 @@
     "@queuebridge/contracts": "workspace:*",
     "@queuebridge/domain": "workspace:*",
     "@queuebridge/ui": "workspace:*",
-    "i18next": "24.2.0",
+    "i18next": "26.3.4",
     "qrcode": "1.5.4",
     "react": "19.0.0",
     "react-dom": "19.0.0",
